@@ -116,7 +116,7 @@ Developed an interactive portfolio management dashboard to track projects, skill
 
 ## 📧 Contact  
 
-Email: your-email@example.com  
+Email:  sandipkumarnke9@gmail.com  
 
 ---
 
